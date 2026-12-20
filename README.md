@@ -13,7 +13,7 @@ interpreted by most 3D visualisation software like Blender or Imaris.
 
 **Macro 1: Slicing:**
 
-This code allows typical AFM images to be sliced into a stack of binary 2D `Z slices` (user choice, max. 2100 approximate depending on computer specs). 
+This code allows typical AFM images to be sliced into a stack of binary 2D `Z slices` (user choice, maximum number of slices depending on computer specs). 
 The resultant image can then be further analysed using **Macro 2** or **Macro 3**. 
 
 **Macro 2: Pore Analysis:**
@@ -41,7 +41,7 @@ The volume calculation can be made in two ways:
 3. The code is currenlty composed of Macro 1, Macro 2 and Macro 3. Macro 1 should always be run first, followed by macro 2 for pore analysis, or macro 3 for volume analysis.
 4. The input file should be an AFM height image in .tif format extracted preferably from open-source software like Gwyddion or TopoStats, but other non-open source formats are accepted too. 
 5. **IMPORTANT**  `The imput image should not have any scale bar, colour bar or any additional drawing, just the image without any edges` e.g. in Gwyddion you can do this by following these instructions: _File > Save as > File type (.TIFF) > Export Tiff window > Lateral scale (None) > Value scale (None) > Image draw frame (unticked)_
-6. For each set of images being run, you will need a .txt file for each of the xy dimensions, and for the z-range of the images. See Example_xy.txt and Example_depths.txt for how to set up this data (measure in Gwyddion)
+6. For each set of images being run, you will need a .txt file for each of the xy dimensions, and for the z-range of the images. See Example_xy.txt and Example_depths.txt for how to set up this data (measure in AFM-friendly reading software).
 7. Open Macro 1 in FIJI and click **Run**, follow the instructions in the popup windows. Slice number should be optimised to your datasets, but we recommend 2 nm z-resolution for volumes, and 0.1 nm resolution for pores
 8. For pore analysis, run Macro 2 and selecct the same folder of images that you selected for Macro 1, followed by your xy and depth .txt files.
 9. For volume analysis, run Macro 3 and select the same folder of images that you selected for Macro 1 followed by your xy and depth .txt files.
