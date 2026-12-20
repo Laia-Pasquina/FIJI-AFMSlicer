@@ -31,9 +31,9 @@ Then it performs a custom connect components routine to connect the objects acro
 Finally, the morphology of the objects can be analysed in 3D. Currently, it calculates the volume of these objects using MorphoLibJ plugin [[2](https://doi.org/10.1093/bioinformatics/btw413).]
 
 The volume calculation can be made in two ways: 
-- `To the 50% of Watershed`: Meaning the volume of the object will start to be calculated from the location of the maxima pixel, and it will continue calculating until it reaches the 50% of the watershed contourn.
-- `Total apparent volume`: The volume of the object will be calculated for the full span of the stack of slices after removal of slices corresponding to flat background which would.
-- `To Watershed`: The volume of the object will be calculated until its XY area matches that on the watershed.
+- `To the 50% of image`: The volume of the object will be calculated from the top 50% of slices
+- `Total apparent volume`: The volume of the object will be calculated for the full span of the stack of slices after removal of slices corresponding to flat background.
+- `To Watershed`: The volume of the object will be calculated from the top slice, going down until its XY area matches that on the watershed.
 
 ## Steps to follow 
 
